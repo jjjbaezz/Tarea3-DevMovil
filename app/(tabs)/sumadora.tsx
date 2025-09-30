@@ -43,7 +43,7 @@ export default function SumadoraScreen() {
       >
         <View style={styles.card}>
           <Text style={styles.title}>Sumadora</Text>
-          <Text style={styles.subtitle}>Suma dos números reales</Text>
+          <Text style={styles.subtitle}>Coloca los numeros a sumar:</Text>
 
           <TextInput
             style={styles.input}
